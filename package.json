@@ -1,0 +1,47 @@
+{
+  "name": "@sarmkadan/markdown-it-lite",
+  "version": "1.0.0",
+  "description": "Fast Markdown to HTML renderer - GFM tables, code highlighting, XSS-safe, tree-shakeable",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": "./index.js",
+    "./sanitizer": "./src/sanitizer.js",
+    "./highlighter": "./src/highlighter.js",
+    "./inline": "./src/inline.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/"
+  ],
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "keywords": [
+    "markdown",
+    "html",
+    "renderer",
+    "parser",
+    "gfm",
+    "sanitize",
+    "highlight",
+    "tables",
+    "xss",
+    "zero-dependency"
+  ],
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "license": "MIT",
+  "homepage": "https://sarmkadan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/markdown-it-lite"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/markdown-it-lite/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {}
+}
